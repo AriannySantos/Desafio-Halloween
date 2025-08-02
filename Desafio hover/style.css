@@ -1,0 +1,7 @@
+img{ 
+    height:400px;
+    width:600px;
+}
+#frente:hover{
+    content: url("img/a-morte-do-demonio.webp");
+}
